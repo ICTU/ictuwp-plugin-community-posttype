@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: ICTU / Digitale Overheid / Community\n"
-"POT-Creation-Date: 2026-02-16 16:02+0100\n"
-"PO-Revision-Date: 2026-02-16 16:02+0100\n"
+"POT-Creation-Date: 2026-12-07 14:58+0100\n"
+"PO-Revision-Date: 2026-12-07 14:58+0100\n"
 "Last-Translator: Paul van Buuren <poedit@wbvb.nl>\n"
 "Language-Team: Paul van Buuren <poedit@wbvb.nl>\n"
 "Language: en_US\n"
@@ -10,7 +10,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.8\n"
+"X-Generator: Poedit 3.10\n"
 "X-Poedit-Basepath: ..\n"
 "X-Poedit-Flags-xgettext: --add-comments=translators:\n"
 "X-Poedit-WPHeader: ictuwp-plugin-community-posttype.php\n"
@@ -19,6 +19,38 @@ msgstr ""
 "__;_e;_n:1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;esc_attr__;esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;_n_noop:1,2;_nx_noop:3c,1,2;__ngettext_noop:1,2\n"
 "X-Poedit-SearchPath-0: .\n"
 "X-Poedit-SearchPathExcluded-0: *.min.js\n"
+
+#. Plugin Name of the plugin/theme
+#: ictuwp-plugin-community-posttype.php:8
+msgid "ICTU / WP / DO - Community CPT and pages"
+msgstr ""
+
+#. Plugin URI of the plugin/theme
+#: ictuwp-plugin-community-posttype.php:9
+msgid "https://github.com/ICTU/ictuwp-plugin-community-posttype"
+msgstr ""
+
+#. Description of the plugin/theme
+#: ictuwp-plugin-community-posttype.php:10
+msgid ""
+"Plugin voor het aanmaken van posttype 'community' en bijbehorende "
+"taxonomieen."
+msgstr ""
+
+#. Description of the plugin/theme
+#: ictuwp-plugin-community-posttype.php:12
+msgid "Better styling for search results for local search engine."
+msgstr ""
+
+#. Author of the plugin/theme
+#: ictuwp-plugin-community-posttype.php:13
+msgid "Paul van Buuren"
+msgstr ""
+
+#. Author URI of the plugin/theme
+#: ictuwp-plugin-community-posttype.php:14
+msgid "https://github.com/ICTU/ictuwp-plugin-community-posttype/"
+msgstr ""
 
 #: ictuwp-plugin-community-posttype.php:181
 msgctxt "naam template"
@@ -80,25 +112,25 @@ msgid ""
 msgstr "This page will be used in breadcrumbs for community related content."
 
 #: ictuwp-plugin-community-posttype.php:605
-#: templates/template-overview-communities.php:603
+#: templates/template-overview-communities.php:610
 msgctxt "Titel in filter"
 msgid "Thema"
 msgstr ""
 
 #: ictuwp-plugin-community-posttype.php:629
-#: templates/template-overview-communities.php:599
+#: templates/template-overview-communities.php:606
 msgctxt "Titel in filter"
 msgid "Type community"
 msgstr ""
 
 #: ictuwp-plugin-community-posttype.php:653
-#: templates/template-overview-communities.php:606
+#: templates/template-overview-communities.php:613
 msgctxt "Titel in filter"
 msgid "Type professional"
 msgstr ""
 
 #: ictuwp-plugin-community-posttype.php:677
-#: templates/template-overview-communities.php:609
+#: templates/template-overview-communities.php:616
 msgctxt "Titel in filter"
 msgid "Type organisatie"
 msgstr ""
@@ -210,7 +242,7 @@ msgid "Eigenschappen community"
 msgstr ""
 
 #: includes/register-community-posttype.php:34
-#: includes/register-community-posttype.php:95
+#: includes/register-community-posttype.php:150
 msgctxt "post type"
 msgid "Parent Map:"
 msgstr ""
@@ -226,411 +258,447 @@ msgid "Community toevoegen"
 msgstr ""
 
 #: includes/register-community-posttype.php:37
-#: includes/register-community-posttype.php:98
+#: includes/register-community-posttype.php:94
+#: includes/register-community-posttype.php:153
 msgctxt "post type"
 msgid "Toevoegen"
 msgstr ""
 
 #: includes/register-community-posttype.php:38
+#: includes/register-community-posttype.php:95
 msgctxt "post type"
 msgid "Nieuw community"
 msgstr ""
 
 #: includes/register-community-posttype.php:39
+#: includes/register-community-posttype.php:96
 msgctxt "post type"
 msgid "Bewerk community"
 msgstr "Edit community"
 
 #: includes/register-community-posttype.php:40
+#: includes/register-community-posttype.php:97
 msgctxt "post type"
 msgid "Update community"
 msgstr ""
 
 #: includes/register-community-posttype.php:41
+#: includes/register-community-posttype.php:98
 msgctxt "post type"
 msgid "Bekijk community"
 msgstr "View community"
 
 #: includes/register-community-posttype.php:42
+#: includes/register-community-posttype.php:99
 msgctxt "post type"
 msgid "Bekijk community's"
 msgstr "View communities"
 
 #: includes/register-community-posttype.php:43
+#: includes/register-community-posttype.php:100
 msgctxt "post type"
 msgid "Zoek community"
 msgstr ""
 
 #: includes/register-community-posttype.php:44
-#: includes/register-community-posttype.php:105
+#: includes/register-community-posttype.php:101
+#: includes/register-community-posttype.php:160
 msgctxt "post type"
 msgid "Not found"
 msgstr ""
 
 #: includes/register-community-posttype.php:45
-#: includes/register-community-posttype.php:106
+#: includes/register-community-posttype.php:102
+#: includes/register-community-posttype.php:161
 msgctxt "post type"
 msgid "Not found in Trash"
 msgstr ""
 
 #: includes/register-community-posttype.php:46
-#: includes/register-community-posttype.php:107
+#: includes/register-community-posttype.php:103
+#: includes/register-community-posttype.php:162
 msgctxt "post type"
 msgid "Featured Image"
 msgstr ""
 
 #: includes/register-community-posttype.php:47
-#: includes/register-community-posttype.php:108
+#: includes/register-community-posttype.php:104
+#: includes/register-community-posttype.php:163
 msgctxt "post type"
 msgid "Set featured image"
 msgstr ""
 
 #: includes/register-community-posttype.php:48
-#: includes/register-community-posttype.php:109
+#: includes/register-community-posttype.php:105
+#: includes/register-community-posttype.php:164
 msgctxt "post type"
 msgid "Remove featured image"
 msgstr ""
 
 #: includes/register-community-posttype.php:49
-#: includes/register-community-posttype.php:110
+#: includes/register-community-posttype.php:106
+#: includes/register-community-posttype.php:165
 msgctxt "post type"
 msgid "Use as featured image"
 msgstr ""
 
 #: includes/register-community-posttype.php:50
-#: includes/register-community-posttype.php:111
+#: includes/register-community-posttype.php:107
+#: includes/register-community-posttype.php:166
 msgctxt "post type"
 msgid "Insert into Map"
 msgstr ""
 
 #: includes/register-community-posttype.php:51
+#: includes/register-community-posttype.php:108
 msgctxt "post type"
 msgid "Uploaded to this community"
 msgstr ""
 
 #: includes/register-community-posttype.php:52
-#: includes/register-community-posttype.php:113
+#: includes/register-community-posttype.php:109
+#: includes/register-community-posttype.php:168
 msgctxt "post type"
 msgid "Map list"
 msgstr ""
 
 #: includes/register-community-posttype.php:53
-#: includes/register-community-posttype.php:114
+#: includes/register-community-posttype.php:110
+#: includes/register-community-posttype.php:169
 msgctxt "post type"
 msgid "Maps list navigation"
 msgstr ""
 
 #: includes/register-community-posttype.php:54
+#: includes/register-community-posttype.php:111
 msgctxt "post type"
 msgid "Filter community list"
 msgstr ""
 
+#: includes/register-community-posttype.php:85
+#: includes/register-community-posttype.php:86
+#: includes/register-community-posttype.php:87
+#: includes/register-community-posttype.php:88
 #: includes/register-community-posttype.php:89
+#: includes/register-community-posttype.php:90
 #: includes/register-community-posttype.php:91
+#: includes/register-community-posttype.php:92
+#: includes/register-community-posttype.php:93
+msgctxt "post type"
+msgid "DO_COMMUNITY_RSS_FEED_POSTS"
+msgstr ""
+
+#: includes/register-community-posttype.php:144
+#: includes/register-community-posttype.php:146
 msgctxt "post type"
 msgid "RSS berichten"
 msgstr ""
 
-#: includes/register-community-posttype.php:90
-#: includes/register-community-posttype.php:92
+#: includes/register-community-posttype.php:145
+#: includes/register-community-posttype.php:147
 msgctxt "post type"
 msgid "RSS bericht"
 msgstr ""
 
-#: includes/register-community-posttype.php:93
+#: includes/register-community-posttype.php:148
 msgctxt "post type"
 msgid "Overzicht RSS berichten"
 msgstr ""
 
-#: includes/register-community-posttype.php:94
+#: includes/register-community-posttype.php:149
 msgctxt "post type"
 msgid "Eigenschappen RSS bericht"
 msgstr ""
 
-#: includes/register-community-posttype.php:96
+#: includes/register-community-posttype.php:151
 msgctxt "post type"
 msgid "Geimporteerde items"
 msgstr ""
 
-#: includes/register-community-posttype.php:97
+#: includes/register-community-posttype.php:152
 msgctxt "post type"
 msgid "RSS bericht toevoegen"
 msgstr ""
 
-#: includes/register-community-posttype.php:99
+#: includes/register-community-posttype.php:154
 msgctxt "post type"
 msgid "Nieuw RSS bericht"
 msgstr ""
 
-#: includes/register-community-posttype.php:100
+#: includes/register-community-posttype.php:155
 msgctxt "post type"
 msgid "Bewerk RSS bericht"
 msgstr ""
 
-#: includes/register-community-posttype.php:101
+#: includes/register-community-posttype.php:156
 msgctxt "post type"
 msgid "Update RSS bericht"
 msgstr ""
 
-#: includes/register-community-posttype.php:102
+#: includes/register-community-posttype.php:157
 msgctxt "post type"
 msgid "Bekijk RSS bericht"
 msgstr ""
 
-#: includes/register-community-posttype.php:103
+#: includes/register-community-posttype.php:158
 msgctxt "post type"
 msgid "Bekijk RSS berichten"
 msgstr ""
 
-#: includes/register-community-posttype.php:104
+#: includes/register-community-posttype.php:159
 msgctxt "post type"
 msgid "Zoek RSS bericht"
 msgstr ""
 
-#: includes/register-community-posttype.php:112
+#: includes/register-community-posttype.php:167
 msgctxt "post type"
 msgid "Uploaded to this RSS bericht"
 msgstr ""
 
-#: includes/register-community-posttype.php:115
+#: includes/register-community-posttype.php:170
 msgctxt "post type"
 msgid "Filter RSS bericht list"
 msgstr ""
 
-#: includes/register-community-posttype.php:158
+#: includes/register-community-posttype.php:213
 msgctxt "taxonomy"
 msgid "Type community"
 msgstr ""
 
-#: includes/register-community-posttype.php:159
+#: includes/register-community-posttype.php:214
 msgctxt "taxonomy singular name"
 msgid "Communitytype"
 msgstr ""
 
-#: includes/register-community-posttype.php:160
+#: includes/register-community-posttype.php:215
 msgctxt "taxonomy"
 msgid "Search communitytype"
 msgstr ""
 
-#: includes/register-community-posttype.php:161
+#: includes/register-community-posttype.php:216
 msgctxt "taxonomy"
 msgid "All communitytypes"
 msgstr ""
 
-#: includes/register-community-posttype.php:162
+#: includes/register-community-posttype.php:217
 msgctxt "taxonomy"
 msgid "Parent communitytype"
 msgstr ""
 
-#: includes/register-community-posttype.php:163
+#: includes/register-community-posttype.php:218
 msgctxt "taxonomy"
 msgid "Parent communitytype:"
 msgstr ""
 
-#: includes/register-community-posttype.php:164
+#: includes/register-community-posttype.php:219
 msgctxt "taxonomy"
 msgid "Edit communitytype"
 msgstr ""
 
-#: includes/register-community-posttype.php:165
+#: includes/register-community-posttype.php:220
 msgctxt "taxonomy"
 msgid "Bekijk communitytype"
 msgstr ""
 
-#: includes/register-community-posttype.php:166
+#: includes/register-community-posttype.php:221
 msgctxt "taxonomy"
 msgid "Update communitytype"
 msgstr ""
 
-#: includes/register-community-posttype.php:167
+#: includes/register-community-posttype.php:222
 msgctxt "taxonomy"
 msgid "Add new communitytype"
 msgstr ""
 
-#: includes/register-community-posttype.php:168
+#: includes/register-community-posttype.php:223
 msgctxt "taxonomy"
 msgid "New communitytype name"
 msgstr ""
 
-#: includes/register-community-posttype.php:169
+#: includes/register-community-posttype.php:224
 msgctxt "taxonomy"
-msgid "Types"
+msgid "tax: Types"
 msgstr ""
 
-#: includes/register-community-posttype.php:187
-#: includes/register-community-posttype.php:198
+#: includes/register-community-posttype.php:243
+#: includes/register-community-posttype.php:254
 msgctxt "taxonomy"
-msgid "Thema's"
+msgid "Thema`s"
 msgstr ""
 
-#: includes/register-community-posttype.php:188
+#: includes/register-community-posttype.php:244
 msgctxt "taxonomy singular name"
 msgid "Thema"
 msgstr ""
 
-#: includes/register-community-posttype.php:189
+#: includes/register-community-posttype.php:245
 msgctxt "taxonomy"
 msgid "Search thema's"
 msgstr ""
 
-#: includes/register-community-posttype.php:190
+#: includes/register-community-posttype.php:246
 msgctxt "taxonomy"
 msgid "Alle thema's"
 msgstr ""
 
-#: includes/register-community-posttype.php:191
+#: includes/register-community-posttype.php:247
 msgctxt "taxonomy"
 msgid "Parent thema"
 msgstr ""
 
-#: includes/register-community-posttype.php:192
+#: includes/register-community-posttype.php:248
 msgctxt "taxonomy"
 msgid "Parent thema:"
 msgstr ""
 
-#: includes/register-community-posttype.php:193
+#: includes/register-community-posttype.php:249
 msgctxt "taxonomy"
 msgid "Bekijk thema"
 msgstr ""
 
-#: includes/register-community-posttype.php:194
+#: includes/register-community-posttype.php:250
 msgctxt "taxonomy"
 msgid "Edit thema"
 msgstr ""
 
-#: includes/register-community-posttype.php:195
+#: includes/register-community-posttype.php:251
 msgctxt "taxonomy"
 msgid "Update thema"
 msgstr ""
 
-#: includes/register-community-posttype.php:196
+#: includes/register-community-posttype.php:252
 msgctxt "taxonomy"
 msgid "Add new thema"
 msgstr ""
 
-#: includes/register-community-posttype.php:197
+#: includes/register-community-posttype.php:253
 msgctxt "taxonomy"
 msgid "New thema name"
 msgstr ""
 
-#: includes/register-community-posttype.php:217
+#: includes/register-community-posttype.php:255
+msgctxt "taxonomy"
+msgid "tax: Thema's"
+msgstr ""
+
+#: includes/register-community-posttype.php:275
 msgctxt "taxonomy"
 msgid "Types organisatie"
 msgstr ""
 
-#: includes/register-community-posttype.php:218
+#: includes/register-community-posttype.php:276
 msgctxt "taxonomy singular name"
 msgid "Type organisatie"
 msgstr ""
 
-#: includes/register-community-posttype.php:219
+#: includes/register-community-posttype.php:277
 msgctxt "taxonomy"
 msgid "Search organisatie-types"
 msgstr ""
 
-#: includes/register-community-posttype.php:220
+#: includes/register-community-posttype.php:278
 msgctxt "taxonomy"
 msgid "Alle organisatie-types"
 msgstr ""
 
-#: includes/register-community-posttype.php:221
+#: includes/register-community-posttype.php:279
 msgctxt "taxonomy"
 msgid "Parent organisatie-type"
 msgstr ""
 
-#: includes/register-community-posttype.php:222
+#: includes/register-community-posttype.php:280
 msgctxt "taxonomy"
 msgid "Parent organisatie-type:"
 msgstr ""
 
-#: includes/register-community-posttype.php:223
+#: includes/register-community-posttype.php:281
 msgctxt "taxonomy"
 msgid "Bekijk organisatie-type"
 msgstr ""
 
-#: includes/register-community-posttype.php:224
+#: includes/register-community-posttype.php:282
 msgctxt "taxonomy"
 msgid "Edit organisatie-type"
 msgstr ""
 
-#: includes/register-community-posttype.php:225
+#: includes/register-community-posttype.php:283
 msgctxt "taxonomy"
 msgid "Update organisatie-type"
 msgstr ""
 
-#: includes/register-community-posttype.php:226
+#: includes/register-community-posttype.php:284
 msgctxt "taxonomy"
 msgid "Add new organisatie-type"
 msgstr ""
 
-#: includes/register-community-posttype.php:227
+#: includes/register-community-posttype.php:285
 msgctxt "taxonomy"
 msgid "New organisatie-type name"
 msgstr ""
 
-#: includes/register-community-posttype.php:228
+#: includes/register-community-posttype.php:286
 msgctxt "taxonomy"
-msgid "Type organisatie"
+msgid "tax: Type organisatie"
 msgstr ""
 
-#: includes/register-community-posttype.php:248
+#: includes/register-community-posttype.php:307
 msgctxt "taxonomy"
 msgid "Community-doelgroepen"
 msgstr ""
 
-#: includes/register-community-posttype.php:249
+#: includes/register-community-posttype.php:308
 msgctxt "taxonomy singular name"
 msgid "Doelgroep"
 msgstr ""
 
-#: includes/register-community-posttype.php:250
+#: includes/register-community-posttype.php:309
 msgctxt "taxonomy"
 msgid "Search doelgroepen"
 msgstr ""
 
-#: includes/register-community-posttype.php:251
+#: includes/register-community-posttype.php:310
 msgctxt "taxonomy"
 msgid "Alle doelgroepen"
 msgstr ""
 
-#: includes/register-community-posttype.php:252
+#: includes/register-community-posttype.php:311
 msgctxt "taxonomy"
 msgid "Parent doelgroep"
 msgstr ""
 
-#: includes/register-community-posttype.php:253
+#: includes/register-community-posttype.php:312
 msgctxt "taxonomy"
 msgid "Parent doelgroep:"
 msgstr ""
 
-#: includes/register-community-posttype.php:254
+#: includes/register-community-posttype.php:313
 msgctxt "taxonomy"
 msgid "Edit doelgroep"
 msgstr ""
 
-#: includes/register-community-posttype.php:255
+#: includes/register-community-posttype.php:314
 msgctxt "taxonomy"
 msgid "Bekijk doelgroep"
 msgstr ""
 
-#: includes/register-community-posttype.php:256
+#: includes/register-community-posttype.php:315
 msgctxt "taxonomy"
 msgid "Update doelgroep"
 msgstr ""
 
-#: includes/register-community-posttype.php:257
+#: includes/register-community-posttype.php:316
 msgctxt "taxonomy"
 msgid "Add new doelgroep"
 msgstr ""
 
-#: includes/register-community-posttype.php:258
+#: includes/register-community-posttype.php:317
 msgctxt "taxonomy"
 msgid "New doelgroep name"
 msgstr ""
 
-#: includes/register-community-posttype.php:259
+#: includes/register-community-posttype.php:318
 msgctxt "taxonomy"
-msgid "Doelgroepen"
+msgid "tax: Doelgroepen"
 msgstr ""
 
 #: includes/widget-communitys-with-feed.php:34
@@ -707,21 +775,25 @@ msgctxt "RSS importer"
 msgid "Settings"
 msgstr ""
 
-#: rss-importer/rss-importer.php:1056
+#: rss-importer/rss-importer.php:1044
+msgid "Post author"
+msgstr ""
+
+#: rss-importer/rss-importer.php:1076
 msgid "Update options"
 msgstr "Update options"
 
-#: rss-importer/rss-importer.php:1147
+#: rss-importer/rss-importer.php:1167
 msgctxt "RSS importer"
 msgid "Community RSS Syndicator - Mass Modify Selected Feeds"
 msgstr ""
 
-#: rss-importer/rss-importer.php:1159
+#: rss-importer/rss-importer.php:1179
 msgctxt "RSS importer"
 msgid "Community RSS Syndicator - Default Settings"
 msgstr ""
 
-#: rss-importer/rss-importer.php:1169
+#: rss-importer/rss-importer.php:1189
 #, fuzzy
 #| msgctxt "customizer menu"
 #| msgid "Community's"
@@ -729,107 +801,107 @@ msgctxt "RSS settings"
 msgid "Community RSS"
 msgstr "Communities"
 
-#: rss-importer/rss-importer.php:1311
+#: rss-importer/rss-importer.php:1331
 msgctxt "RSS importer"
 msgid "Syndicator Log"
 msgstr ""
 
-#: rss-importer/rss-importer.php:1317
+#: rss-importer/rss-importer.php:1337
 msgctxt "RSS importer"
 msgid "Copy to clipboard"
 msgstr ""
 
-#: rss-importer/rss-importer.php:3769
+#: rss-importer/rss-importer.php:3789
 msgctxt "RSS settings"
 msgid "Check for updates every"
 msgstr ""
 
-#: rss-importer/rss-importer.php:3779
+#: rss-importer/rss-importer.php:3799
 msgctxt "RSS importer"
 msgid "Maximum number of posts"
 msgstr ""
 
-#: rss-importer/rss-importer.php:3788
+#: rss-importer/rss-importer.php:3808
 msgctxt "RSS importer"
 msgid "Check for duplicates by"
 msgstr ""
 
-#: rss-importer/rss-importer.php:3807
+#: rss-importer/rss-importer.php:3827
 msgctxt "RSS importer"
 msgid "Custom taxonomies"
 msgstr ""
 
-#: rss-importer/rss-importer.php:3851
+#: rss-importer/rss-importer.php:3871
 msgctxt "RSS importer"
 msgid "Custom post template"
 msgstr ""
 
-#: rss-importer/rss-importer.php:3873
+#: rss-importer/rss-importer.php:3893
 msgctxt "RSS importer"
 msgid "Post format"
 msgstr ""
 
-#: rss-importer/rss-importer.php:3900
+#: rss-importer/rss-importer.php:3920
 msgctxt "RSS importer"
 msgid "Post author"
 msgstr ""
 
-#: rss-importer/rss-importer.php:3922
+#: rss-importer/rss-importer.php:3942
 msgctxt "RSS importer"
 msgid "Post lifetime"
 msgstr ""
 
-#: rss-importer/rss-importer.php:3933
+#: rss-importer/rss-importer.php:3953
 msgctxt "RSS importer"
 msgid "Post status"
 msgstr ""
 
-#: rss-importer/rss-importer.php:3954
+#: rss-importer/rss-importer.php:3974
 msgctxt "RSS importer"
 msgid "Base date"
 msgstr ""
 
-#: rss-importer/rss-importer.php:3966
+#: rss-importer/rss-importer.php:3986
 msgctxt "RSS importer"
 msgid "Post date adjustment range"
 msgstr ""
 
-#: rss-importer/rss-importer.php:3981
+#: rss-importer/rss-importer.php:4001
 msgctxt "RSS importer"
 msgid "Categories"
 msgstr ""
 
-#: rss-importer/rss-importer.php:3995
+#: rss-importer/rss-importer.php:4015
 msgctxt "RSS importer"
 msgid "Undefined categories"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4015
+#: rss-importer/rss-importer.php:4035
 msgctxt "RSS importer"
 msgid "Tags from category names"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4026
+#: rss-importer/rss-importer.php:4046
 msgctxt "RSS importer"
 msgid "Post tags"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4036
+#: rss-importer/rss-importer.php:4056
 msgctxt "RSS importer"
 msgid "Auto tags"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4047
+#: rss-importer/rss-importer.php:4067
 msgctxt "RSS importer"
 msgid "Tags to WooCommerce"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4058
+#: rss-importer/rss-importer.php:4078
 msgctxt "RSS importer"
 msgid "Categories to WooCommerce"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4069
+#: rss-importer/rss-importer.php:4089
 #, fuzzy
 #| msgctxt "customizer menu"
 #| msgid "Community's"
@@ -837,357 +909,357 @@ msgctxt "RSS importer"
 msgid "Comments"
 msgstr "Communities"
 
-#: rss-importer/rss-importer.php:4080
+#: rss-importer/rss-importer.php:4100
 msgctxt "RSS importer"
 msgid "Pings"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4103
+#: rss-importer/rss-importer.php:4123
 msgctxt "RSS importer"
 msgid "Store images locally"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4135
+#: rss-importer/rss-importer.php:4155
 msgctxt "RSS importer"
 msgid "Add to Media Library"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4149
+#: rss-importer/rss-importer.php:4169
 msgctxt "RSS importer"
 msgid "Media attachments"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4178
+#: rss-importer/rss-importer.php:4198
 msgctxt "RSS importer"
 msgid "Post thumbnails"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4195
+#: rss-importer/rss-importer.php:4215
 msgctxt "RSS importer"
 msgid "Use FIFU"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4208
+#: rss-importer/rss-importer.php:4228
 msgctxt "RSS importer"
 msgid "Alternative thumbnail source"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4219
+#: rss-importer/rss-importer.php:4239
 msgctxt "RSS importer"
 msgid "Post thumbnail is required"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4243 rss-importer/rss-importer.php:4308
+#: rss-importer/rss-importer.php:4263 rss-importer/rss-importer.php:4328
 msgctxt "RSS importer"
 msgid "Post title"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4256
+#: rss-importer/rss-importer.php:4276
 msgctxt "RSS importer"
 msgid "Post slug"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4267
+#: rss-importer/rss-importer.php:4287
 msgctxt "RSS importer"
 msgid "Remove emojis from post slugs"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4277
+#: rss-importer/rss-importer.php:4297
 msgctxt "RSS importer"
 msgid "Post content"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4290
+#: rss-importer/rss-importer.php:4310
 msgctxt "RSS importer"
 msgid "Post excerpt"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4305
+#: rss-importer/rss-importer.php:4325
 msgctxt "RSS importer"
 msgid "Post link (URL)"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4311
+#: rss-importer/rss-importer.php:4331
 msgctxt "RSS importer"
 msgid "Post content (HTML)"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4314
+#: rss-importer/rss-importer.php:4334
 msgctxt "RSS importer"
 msgid "Shortened post content (HTML, max characters)"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4317
+#: rss-importer/rss-importer.php:4337
 msgctxt "RSS importer"
 msgid "Post content (plain text, no HTML tags)"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4320
+#: rss-importer/rss-importer.php:4340
 msgctxt "RSS importer"
 msgid "Shortened post content (plain text, max words)"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4323
+#: rss-importer/rss-importer.php:4343
 msgctxt "RSS importer"
 msgid "Post excerpt (HTML)"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4326
+#: rss-importer/rss-importer.php:4346
 msgctxt "RSS importer"
 msgid "Shortened post excerpt (HTML, max characters)"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4329
+#: rss-importer/rss-importer.php:4349
 msgctxt "RSS importer"
 msgid "Post excerpt (plain text, no HTML tags)"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4332
+#: rss-importer/rss-importer.php:4352
 msgctxt "RSS importer"
 msgid "Shortened post excerpt (plain text, max words)"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4335
+#: rss-importer/rss-importer.php:4355
 msgctxt "RSS importer"
 msgid "Media enclosure URL"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4338
+#: rss-importer/rss-importer.php:4358
 msgctxt "RSS importer"
 msgid "Media description"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4341
+#: rss-importer/rss-importer.php:4361
 msgctxt "RSS importer"
 msgid "Media thumbnail URL by index (0-based)"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4344
+#: rss-importer/rss-importer.php:4364
 msgctxt "RSS importer"
 msgid "Media content URL by index (0-based)"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4347
+#: rss-importer/rss-importer.php:4367
 msgctxt "RSS importer"
 msgid "Embed code for a YouTube video matching the keyword"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4350
+#: rss-importer/rss-importer.php:4370
 msgctxt "RSS importer"
 msgid "Post GUID"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4353
+#: rss-importer/rss-importer.php:4373
 msgctxt "RSS importer"
 msgid "Post date (default format)"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4356
+#: rss-importer/rss-importer.php:4376
 msgctxt "RSS importer"
 msgid "Post date (custom PHP date format, e.g. Y-m-d)"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4359
+#: rss-importer/rss-importer.php:4379
 msgctxt "RSS importer"
 msgid "Comma-separated post categories"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4362
+#: rss-importer/rss-importer.php:4382
 msgctxt "RSS importer"
 msgid "Value of an XML tag from the feed"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4365
+#: rss-importer/rss-importer.php:4385
 msgctxt "RSS importer"
 msgid "Attribute value of an XML tag"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4392
+#: rss-importer/rss-importer.php:4412
 msgctxt "RSS importer"
 msgid "HTML tags to strip"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4403
+#: rss-importer/rss-importer.php:4423
 msgctxt "RSS importer"
 msgid "UTF-8 encoding"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4417
+#: rss-importer/rss-importer.php:4437
 msgctxt "RSS importer"
 msgid "Convert character encoding"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4428
+#: rss-importer/rss-importer.php:4448
 msgctxt "RSS importer"
 msgid "Sanitize content"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4484
+#: rss-importer/rss-importer.php:4504
 msgctxt "RSS importer"
 msgid "Apply filtering to"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4496
+#: rss-importer/rss-importer.php:4516
 msgctxt "RSS importer"
 msgid "Must contain any of these keywords"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4504
+#: rss-importer/rss-importer.php:4524
 msgctxt "RSS importer"
 msgid "Must contain all these keywords"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4512
+#: rss-importer/rss-importer.php:4532
 msgctxt "RSS importer"
 msgid "Must contain none of these keywords"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4520
+#: rss-importer/rss-importer.php:4540
 msgctxt "RSS importer"
 msgid "Must contain any of these tags"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4528
+#: rss-importer/rss-importer.php:4548
 msgctxt "RSS importer"
 msgid "Must contain none of these tags"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4536
+#: rss-importer/rss-importer.php:4556
 msgctxt "RSS importer"
 msgid "Must be newer than"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4545
+#: rss-importer/rss-importer.php:4565
 msgctxt "RSS importer"
 msgid "Must be older than"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4554
+#: rss-importer/rss-importer.php:4574
 msgctxt "RSS importer"
 msgid "Must be longer than"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4562
+#: rss-importer/rss-importer.php:4582
 msgctxt "RSS importer"
 msgid "Must be shorter than"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4577
+#: rss-importer/rss-importer.php:4597
 msgctxt "RSS importer"
 msgid "Apply these settings to selected feeds"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4578 rss-importer/rss-importer.php:4582
-#: rss-importer/rss-importer.php:4586 rss-importer/rss-importer.php:4591
+#: rss-importer/rss-importer.php:4598 rss-importer/rss-importer.php:4602
+#: rss-importer/rss-importer.php:4606 rss-importer/rss-importer.php:4611
 msgctxt "RSS importer"
 msgid "Cancel"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4581
+#: rss-importer/rss-importer.php:4601
 msgctxt "RSS importer"
 msgid "Update Feed Settings"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4585
+#: rss-importer/rss-importer.php:4605
 msgctxt "RSS importer"
 msgid "Syndicate This Feed"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4590
+#: rss-importer/rss-importer.php:4610
 msgctxt "RSS importer"
 msgid "Update default settings"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4629
+#: rss-importer/rss-importer.php:4649
 msgctxt "RSS importer"
 msgid "User agent"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4640
+#: rss-importer/rss-importer.php:4660
 msgctxt "RSS importer"
 msgid "HTTP headers"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4669
+#: rss-importer/rss-importer.php:4689
 msgctxt "RSS importer"
 msgid "&nbsp; Syndicate &raquo; &nbsp;"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4703
+#: rss-importer/rss-importer.php:4723
 msgctxt "RSS importer"
 msgid "Feed title"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4704
+#: rss-importer/rss-importer.php:4724
 msgctxt "RSS importer"
 msgid "URL"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4705
+#: rss-importer/rss-importer.php:4725
 msgctxt "RSS importer"
 msgid "Next update"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4706
+#: rss-importer/rss-importer.php:4726
 msgctxt "RSS importer"
 msgid "Last update"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4731
+#: rss-importer/rss-importer.php:4751
 msgctxt "RSS importer"
 msgid "&#x23E9; Pull selected feeds now!"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4734
+#: rss-importer/rss-importer.php:4754
 msgctxt "RSS importer"
 msgid "Mass modify selected feeds"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4737
+#: rss-importer/rss-importer.php:4757
 msgctxt "RSS importer"
 msgid "Shuffle update times"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4744
+#: rss-importer/rss-importer.php:4764
 msgctxt "RSS importer"
 msgid "&#x274C; Delete selected feeds and syndicated posts"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4746
+#: rss-importer/rss-importer.php:4766
 msgid "Delete selected feeds and syndicated posts?"
-msgstr ""
-
-#: rss-importer/rss-importer.php:4748
-msgctxt "RSS importer"
-msgid "&#x274C; Delete selected feeds"
-msgstr ""
-
-#: rss-importer/rss-importer.php:4750
-msgid "Delete selected feeds?"
-msgstr ""
-
-#: rss-importer/rss-importer.php:4752
-msgctxt "RSS importer"
-msgid "&#x274C; Delete posts syndicated from selected feeds"
-msgstr ""
-
-#: rss-importer/rss-importer.php:4754
-msgid "Delete posts syndicated from selected feeds?"
 msgstr ""
 
 #: rss-importer/rss-importer.php:4768
 msgctxt "RSS importer"
+msgid "&#x274C; Delete selected feeds"
+msgstr ""
+
+#: rss-importer/rss-importer.php:4770
+msgid "Delete selected feeds?"
+msgstr ""
+
+#: rss-importer/rss-importer.php:4772
+msgctxt "RSS importer"
+msgid "&#x274C; Delete posts syndicated from selected feeds"
+msgstr ""
+
+#: rss-importer/rss-importer.php:4774
+msgid "Delete posts syndicated from selected feeds?"
+msgstr ""
+
+#: rss-importer/rss-importer.php:4788
+msgctxt "RSS importer"
 msgid "Alter default settings"
 msgstr ""
 
-#: rss-importer/rss-importer.php:4891 rss-importer/rss-importer.php:4892
+#: rss-importer/rss-importer.php:4911 rss-importer/rss-importer.php:4912
 #, fuzzy
 #| msgctxt "customizer menu"
 #| msgid "Community's"
-msgid "Community feeds"
+msgid "Community feeds (OUD)"
 msgstr "Communities"
 
-#: rss-importer/rss-importer.php:4901 rss-importer/rss-importer.php:4902
+#: rss-importer/rss-importer.php:4932 rss-importer/rss-importer.php:4933
 msgid "Feeds settings"
 msgstr ""
 
@@ -1251,53 +1323,53 @@ msgctxt "reset filter"
 msgid "Toon alle community's"
 msgstr ""
 
-#: templates/template-overview-communities.php:421
+#: templates/template-overview-communities.php:425
 msgctxt "read more visible link text"
 msgid "Lees meer"
 msgstr ""
 
-#: templates/template-overview-communities.php:421
+#: templates/template-overview-communities.php:425
 #, php-format
 msgctxt "read more invisible link text"
 msgid "over de community %s"
 msgstr ""
 
-#: templates/template-overview-communities.php:469
+#: templates/template-overview-communities.php:474
 msgctxt "no results"
 msgid "Geen community's gevonden"
 msgstr ""
 
-#: templates/template-overview-communities.php:481
+#: templates/template-overview-communities.php:486
 #: templates/template-rss-agenda.php:89
 msgctxt "Header rss links"
 msgid "Agenda"
 msgstr ""
 
-#: templates/template-overview-communities.php:522
+#: templates/template-overview-communities.php:528
 #: templates/template-rss-posts.php:90
 msgctxt "Header rss links"
 msgid "Berichten"
 msgstr ""
 
-#: templates/template-overview-communities.php:560
+#: templates/template-overview-communities.php:567
 msgctxt "label keyword veld"
 msgid "Laatst toegevoegd"
 msgstr ""
 
-#: templates/template-overview-communities.php:660
+#: templates/template-overview-communities.php:667
 msgctxt "label keyword veld"
 msgid "Onderwerpen, types en doelgroepen"
 msgstr ""
 
-#: templates/template-overview-communities.php:797
+#: templates/template-overview-communities.php:804
 msgid "Types"
 msgstr ""
 
-#: templates/template-overview-communities.php:798
+#: templates/template-overview-communities.php:805
 msgid "Onderwerpen"
 msgstr ""
 
-#: templates/template-overview-communities.php:799
+#: templates/template-overview-communities.php:806
 msgid "Doelgroepen"
 msgstr ""
 
@@ -1309,28 +1381,6 @@ msgstr ""
 #: templates/template-rss-agenda.php:52 templates/template-rss-posts.php:52
 msgctxt "button label berichten"
 msgid "Filter"
-msgstr ""
-
-#. Plugin Name of the plugin/theme
-msgid "ICTU / Digitale Overheid / Community"
-msgstr ""
-
-#. Plugin URI of the plugin/theme
-msgid "https://github.com/ICTU/ictuwp-plugin-community-posttype"
-msgstr ""
-
-#. Description of the plugin/theme
-msgid ""
-"Plugin voor het aanmaken van posttype 'community' en bijbehorende "
-"taxonomieen."
-msgstr ""
-
-#. Author of the plugin/theme
-msgid "Paul van Buuren"
-msgstr ""
-
-#. Author URI of the plugin/theme
-msgid "https://github.com/ICTU/ictuwp-plugin-community-posttype/"
 msgstr ""
 
 #~ msgctxt "header overview"
