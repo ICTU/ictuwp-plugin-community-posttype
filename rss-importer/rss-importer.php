@@ -1039,6 +1039,24 @@ function rss_retrieval_options_menu() {
                                     execute all operations. If set to zero, no time limit is imposed.</p>
                             </td>
                         </tr>
+
+                        <tr>
+                            <th scope="row"><?php $this->showChangeBox($change_selected, 'post_author'); ?><?php echo esc_html__('Post author', 'rss-retriever-lite'); ?></th>
+                            <td>
+                                <select name="post_author">
+                                    <?php
+                                    $wp_user_search = get_users(array('role__in' => ['author', 'editor', 'administrator']));
+                                    foreach ($wp_user_search as $user) {
+                                        echo '<option ' . ((intval($settings['post_author']) === intval($user->ID)) ? 'selected ' : '') . 'value="' . esc_attr($user->ID) . '">' . esc_html($user->display_name) . '</option>';
+                                    }
+                                    echo '<option ' . ((intval($settings['post_author']) === 0) ? 'selected ' : '') . 'value="0">&lt;random author&gt;</option>';
+                                    ?>
+                                </select>
+                                <p class="description">Assign the post author.</p>
+                            </td>
+                        </tr>
+
+
                         <tr>
                             <th scope="row">Post author</th>
                             <td>
@@ -1050,6 +1068,8 @@ function rss_retrieval_options_menu() {
                             </td>
                         </tr>
                     </table>
+
+
 					<?php wp_nonce_field( 'rss_retrieval_general_settings' ); ?>
                     <br>
                     <div style="text-align:left;">
@@ -4896,15 +4916,26 @@ function rss_retrieval_main_menu() {
 		2
 	);
 
-	add_submenu_page(
-		'edit.php?post_type=' . DO_COMMUNITY_CPT,
-		esc_html__( 'Feeds settings', "wp-rijkshuisstijl" ),
-		esc_html__( 'Feeds settings', "wp-rijkshuisstijl" ),
-		'manage_options',
-		'rss_retrieval_general_settings',
-		'rss_retrieval_options_menu',
-		3
-	);
+
+//    add_submenu_page(
+//            'edit.php?post_type=' . DO_COMMUNITY_CPT,
+//            esc_html__( 'DO_COMMUNITY_RSS_FEED_POSTS', "wp-rijkshuisstijl" ),
+//            esc_html__( 'DO_COMMUNITY_RSS_FEED_POSTS', "wp-rijkshuisstijl" ),
+//            'manage_options',
+//            'rss_retrieval_general_settings',
+//            'rss_retrieval_options_menu',
+//            2
+//    );
+
+    add_submenu_page(
+            'edit.php?post_type=' . DO_COMMUNITY_CPT,
+            esc_html__( 'Feeds settings', "wp-rijkshuisstijl" ),
+            esc_html__( 'Feeds settings', "wp-rijkshuisstijl" ),
+            'manage_options',
+            'rss_retrieval_general_settings',
+            'rss_retrieval_options_menu',
+            3
+    );
 
 }
 

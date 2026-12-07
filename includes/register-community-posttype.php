@@ -64,6 +64,7 @@ $args = array(
 	'has_archive'         => false,
 	'exclude_from_search' => false,
 	'publicly_queryable'  => true,
+	"show_in_rest"        => true,
 	'rewrite'             => array( 'slug' => $slug_of_posttype ),
 	'capability_type'     => 'post'
 );
@@ -74,10 +75,64 @@ register_post_type( DO_COMMUNITY_CPT, $args );
 register_taxonomy_for_object_type( 'post_tag', DO_COMMUNITY_CPT );
 
 //========================================================================================================
+// arguments for DO_COMMUNITY_RSS_FEED_POSTS
+// These are shared for both CPTs:
+
+$args = array(
+    'label'               => esc_html__( DO_COMMUNITY_RSS_FEED_POSTS, 'wp-rijkshuisstijl' ),
+    'description'         => '',
+    'labels'              => array(
+        'name'                  => esc_html_x( 'DO_COMMUNITY_RSS_FEED_POSTS', 'post type', 'wp-rijkshuisstijl' ),
+        'singular_name'         => esc_html_x( 'DO_COMMUNITY_RSS_FEED_POSTS', 'post type', 'wp-rijkshuisstijl' ),
+        'menu_name'             => esc_html_x( 'DO_COMMUNITY_RSS_FEED_POSTS', 'post type', 'wp-rijkshuisstijl' ),
+        'name_admin_bar'        => esc_html_x( 'DO_COMMUNITY_RSS_FEED_POSTS', 'post type', 'wp-rijkshuisstijl' ),
+        'archives'              => esc_html_x( 'DO_COMMUNITY_RSS_FEED_POSTS', 'post type', 'wp-rijkshuisstijl' ),
+        'attributes'            => esc_html_x( 'DO_COMMUNITY_RSS_FEED_POSTS', 'post type', 'wp-rijkshuisstijl' ),
+        'parent_item_colon'     => esc_html_x( 'DO_COMMUNITY_RSS_FEED_POSTS', 'post type', 'wp-rijkshuisstijl' ),
+        'all_items'             => esc_html_x( 'DO_COMMUNITY_RSS_FEED_POSTS', 'post type', 'wp-rijkshuisstijl' ),
+        'add_new_item'          => esc_html_x( 'DO_COMMUNITY_RSS_FEED_POSTS', 'post type', 'wp-rijkshuisstijl' ),
+        'add_new'               => esc_html_x( 'Toevoegen', 'post type', 'wp-rijkshuisstijl' ),
+        'new_item'              => esc_html_x( 'Nieuw community', 'post type', 'wp-rijkshuisstijl' ),
+        'edit_item'             => esc_html_x( 'Bewerk community', 'post type', 'wp-rijkshuisstijl' ),
+        'update_item'           => esc_html_x( 'Update community', 'post type', 'wp-rijkshuisstijl' ),
+        'view_item'             => esc_html_x( 'Bekijk community', 'post type', 'wp-rijkshuisstijl' ),
+        'view_items'            => esc_html_x( 'Bekijk community\'s', 'post type', 'wp-rijkshuisstijl' ),
+        'search_items'          => esc_html_x( 'Zoek community', 'post type', 'wp-rijkshuisstijl' ),
+        'not_found'             => esc_html_x( 'Not found', 'post type', 'wp-rijkshuisstijl' ),
+        'not_found_in_trash'    => esc_html_x( 'Not found in Trash', 'post type', 'wp-rijkshuisstijl' ),
+        'featured_image'        => esc_html_x( 'Featured Image', 'post type', 'wp-rijkshuisstijl' ),
+        'set_featured_image'    => esc_html_x( 'Set featured image', 'post type', 'wp-rijkshuisstijl' ),
+        'remove_featured_image' => esc_html_x( 'Remove featured image', 'post type', 'wp-rijkshuisstijl' ),
+        'use_featured_image'    => esc_html_x( 'Use as featured image', 'post type', 'wp-rijkshuisstijl' ),
+        'insert_into_item'      => esc_html_x( 'Insert into Map', 'post type', 'wp-rijkshuisstijl' ),
+        'uploaded_to_this_item' => esc_html_x( 'Uploaded to this community', 'post type', 'wp-rijkshuisstijl' ),
+        'items_list'            => esc_html_x( 'Map list', 'post type', 'wp-rijkshuisstijl' ),
+        'items_list_navigation' => esc_html_x( 'Maps list navigation', 'post type', 'wp-rijkshuisstijl' ),
+        'filter_items_list'     => esc_html_x( 'Filter community list', 'post type', 'wp-rijkshuisstijl' ),
+    ),
+    'hierarchical'        => false,
+    'show_ui'             => true,
+    'show_in_admin_bar'   => true,
+    'show_in_nav_menus'   => true,
+    'can_export'          => true,
+    'has_archive'         => false,
+    'exclude_from_search' => false,
+    'publicly_queryable'  => true,
+    'rewrite'             => array( 'slug' => $slug_of_posttype ),
+    'capability_type'     => 'post'
+);
+$args['public']   = false;
+$args['supports'] = array( 'title', 'author' );
+
+
+$args['show_in_menu'] = 'edit.php?post_type=' . DO_COMMUNITY_RSS_FEED_POSTS;
+register_post_type( DO_COMMUNITY_RSS_FEED_POSTS, $args );
+
+//========================================================================================================
 // arguments for COMMUNITY_RSS_ITEM
 // These are shared for both CPTs:
 $args['public']   = false;
-$args['supports'] = array( 'title', 'author', 'excerpt', 'editor' );
+$args['supports'] = array( 'title', 'author' );
 $args['show_in_menu'] = 'edit.php?post_type=' . DO_COMMUNITY_CPT;
 
 // -----------------------------------
@@ -166,7 +221,7 @@ $labels = array(
 	'update_item'       => esc_html_x( 'Update communitytype', 'taxonomy', 'wp-rijkshuisstijl' ),
 	'add_new_item'      => esc_html_x( 'Add new communitytype', 'taxonomy', 'wp-rijkshuisstijl' ),
 	'new_item_name'     => esc_html_x( 'New communitytype name', 'taxonomy', 'wp-rijkshuisstijl' ),
-	'menu_name'         => esc_html_x( 'Types', 'taxonomy', 'wp-rijkshuisstijl' ),
+	'menu_name'         => esc_html_x( 'tax: Types', 'taxonomy', 'wp-rijkshuisstijl' ),
 );
 
 $args = array(
@@ -175,6 +230,7 @@ $args = array(
 	'show_ui'           => true,
 	'show_admin_column' => true,
 	'query_var'         => true,
+	"show_in_rest"      => true,
 	'rewrite'           => array( 'slug' => DO_COMMUNITYTYPE_CT ),
 );
 
@@ -184,10 +240,10 @@ register_taxonomy( DO_COMMUNITYTYPE_CT, array( DO_COMMUNITY_CPT ), $args );
 
 // Community-onderwerpen
 $labels = array(
-	'name'              => esc_html_x( 'Thema\'s', 'taxonomy', 'wp-rijkshuisstijl' ),
+	'name'              => esc_html_x( "Thema`s", 'taxonomy', 'wp-rijkshuisstijl' ),
 	'singular_name'     => esc_html_x( 'Thema', 'taxonomy singular name', 'wp-rijkshuisstijl' ),
-	'search_items'      => esc_html_x( 'Search thema\'s', 'taxonomy', 'wp-rijkshuisstijl' ),
-	'all_items'         => esc_html_x( 'Alle thema\'s', 'taxonomy', 'wp-rijkshuisstijl' ),
+	'search_items'      => esc_html_x( "Search thema's", 'taxonomy', 'wp-rijkshuisstijl' ),
+	'all_items'         => esc_html_x( "Alle thema's", 'taxonomy', 'wp-rijkshuisstijl' ),
 	'parent_item'       => esc_html_x( 'Parent thema', 'taxonomy', 'wp-rijkshuisstijl' ),
 	'parent_item_colon' => esc_html_x( 'Parent thema:', 'taxonomy', 'wp-rijkshuisstijl' ),
 	'view_item'         => esc_html_x( 'Bekijk thema', 'taxonomy', 'wp-rijkshuisstijl' ),
@@ -195,7 +251,8 @@ $labels = array(
 	'update_item'       => esc_html_x( 'Update thema', 'taxonomy', 'wp-rijkshuisstijl' ),
 	'add_new_item'      => esc_html_x( 'Add new thema', 'taxonomy', 'wp-rijkshuisstijl' ),
 	'new_item_name'     => esc_html_x( 'New thema name', 'taxonomy', 'wp-rijkshuisstijl' ),
-	'menu_name'         => esc_html_x( 'Thema\'s', 'taxonomy', 'wp-rijkshuisstijl' ),
+	'menu_name'         => esc_html_x( "Thema`s", 'taxonomy', 'wp-rijkshuisstijl' ),
+	'menu_name'         => esc_html_x( 'tax: Thema\'s', 'taxonomy', 'wp-rijkshuisstijl' ),
 );
 
 $args = array(
@@ -205,6 +262,7 @@ $args = array(
 	'show_admin_column' => true,
 	'query_var'         => true,
 	'sort'              => false,
+	"show_in_rest"      => true,
 	'rewrite'           => array( 'slug' => DO_COMMUNITYTOPICS_CT ),
 );
 
@@ -225,7 +283,7 @@ $labels = array(
 	'update_item'       => esc_html_x( 'Update organisatie-type', 'taxonomy', 'wp-rijkshuisstijl' ),
 	'add_new_item'      => esc_html_x( 'Add new organisatie-type', 'taxonomy', 'wp-rijkshuisstijl' ),
 	'new_item_name'     => esc_html_x( 'New organisatie-type name', 'taxonomy', 'wp-rijkshuisstijl' ),
-	'menu_name'         => esc_html_x( 'Type organisatie', 'taxonomy', 'wp-rijkshuisstijl' ),
+	'menu_name'         => esc_html_x( 'tax: Type organisatie', 'taxonomy', 'wp-rijkshuisstijl' ),
 );
 
 $args = array(
@@ -235,6 +293,7 @@ $args = array(
 	'show_admin_column' => true,
 	'query_var'         => true,
 	'sort'              => false,
+	"show_in_rest"      => true,
 	'rewrite'           => array( 'slug' => DO_COMMUNITYBESTUURSLAAG_CT ),
 );
 
@@ -256,7 +315,7 @@ $labels = array(
 	'update_item'       => esc_html_x( 'Update doelgroep', 'taxonomy', 'wp-rijkshuisstijl' ),
 	'add_new_item'      => esc_html_x( 'Add new doelgroep', 'taxonomy', 'wp-rijkshuisstijl' ),
 	'new_item_name'     => esc_html_x( 'New doelgroep name', 'taxonomy', 'wp-rijkshuisstijl' ),
-	'menu_name'         => esc_html_x( 'Doelgroepen', 'taxonomy', 'wp-rijkshuisstijl' ),
+	'menu_name'         => esc_html_x( 'tax: Doelgroepen', 'taxonomy', 'wp-rijkshuisstijl' ),
 );
 
 $args = array(
@@ -266,6 +325,7 @@ $args = array(
 	'show_admin_column' => true,
 	'query_var'         => true,
 	'sort'              => false,
+	"show_in_rest"      => true,
 	'rewrite'           => array( 'slug' => DO_COMMUNITYAUDIENCE_CT ),
 );
 

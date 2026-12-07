@@ -5,11 +5,11 @@
  * @package             ictuwp-plugin-community-posttype
  *
  * @wordpress-plugin
- * Plugin Name:         ICTU / Digitale Overheid / Community
+ * Plugin Name:         ICTU / WP / DO - Community CPT and pages
  * Plugin URI:          https://github.com/ICTU/ictuwp-plugin-community-posttype
  * Description:         Plugin voor het aanmaken van posttype 'community' en bijbehorende taxonomieen.
- * Version:             1.4.1
- * Version description: Upgrade to RSS Aggregator version 5.0.x
+ * Version:             1.4.4
+ * Version description: Better styling for search results for local search engine.
  * Author:              Paul van Buuren
  * Author URI:          https://github.com/ICTU/ictuwp-plugin-community-posttype/
  * License:             GPL-2.0+
@@ -545,7 +545,7 @@ function communitys_filter_breadcrumb( $crumb = '', $args = '' ) {
 		if ( $termid ) {
 			$term   = get_term( $termid );
 			$return .= $term->name;
-		} elseif ( is_singular( CPT_PROJECT ) || is_singular( DO_COMMUNITY_CPT ) ) {
+		} elseif ( is_singular( CPT_PROJECT ) || is_singular( CPT_INNOVATIEPROJECT ) || is_singular( DO_COMMUNITY_CPT ) ) {
 			$return .= get_the_title( $post->ID );
 		} else {
 			//
@@ -1338,12 +1338,12 @@ function community_feed_add_filter_form( $args = array() ) {
 	$args = wp_parse_args( $args, $defaults );
 
 	wp_reset_postdata();
-	$feed_args = array(
+	$args_query = array(
 		'event_type' => $args['event_type'],
 		'debug'      => false,
 	);
 
-	$valid_feeds = community_feed_get_valid_feeds( $feed_args );
+	$valid_feeds = community_feed_get_valid_feeds( $args_query );
 
 	if ( $valid_feeds ) {
 
@@ -1659,6 +1659,7 @@ function community_feed_items_show( $items = array() ) {
 		'after_title'  => '</h2>',
 		'extra_info'   => false,
 		'show_date'    => false,
+		'sectionid'    => 'sectionid',
 		'cssclass'     => '',
 		'echo'         => false
 	);
@@ -1692,6 +1693,8 @@ function community_feed_items_show( $items = array() ) {
 		return false;
 	}
 	$items = $args['items'];
+
+	$return .= '<section id="' . $args['sectionid'] . '">';
 
 	if ( $items->have_posts() ) {
 		$month_previous = '';
@@ -1847,6 +1850,7 @@ function community_feed_items_show( $items = array() ) {
 		$return .= '</ul>';
 
 	}
+	$return .= '</section>';
 
 	return $return;
 }

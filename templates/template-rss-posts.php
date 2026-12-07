@@ -91,6 +91,7 @@ function community_add_posts_grid( $args = array() ) {
 			'type'       => 'posts',
 			'show_date'  => true,
 			'items'      => $rss_items,
+			'sectionid'  => 'berichten',
 			'cssclass'   => 'template-rss-posts'
 		);
 		$rss_content = community_feed_items_show( $args_in );

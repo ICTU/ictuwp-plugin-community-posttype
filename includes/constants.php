@@ -41,6 +41,8 @@ define( 'DO_COMMUNITY_RSS_POST_ITEM', 'rsspostitem' );
 define( 'DO_COMMUNITY_RSS_EVENT_ITEM', 'rsseventitem' );
 
 define( 'DO_COMMUNITY_RSS_FEED_ITEM', 'wprss_feed_item' );
+define( 'DO_COMMUNITY_RSS_FEED_POSTS', 'wprss_feed' );
+//define( 'DO_COMMUNITY_RSS_FEED_EVENTS', 'wprss_feed' );
 
 
 define( 'COMMUNITY_RSS_ITEM', 'communityrssitem' );
